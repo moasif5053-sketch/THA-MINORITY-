@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="128dp"
+    android:height="128dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+
+    <!-- Rounded square background with diagonal gradient -->
+    <path android:pathData="M116,0 H396 A116,116 0 0 1 512,116 V396 A116,116 0 0 1 396,512 H116 A116,116 0 0 1 0,396 V116 A116,116 0 0 1 116,0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="512"
+                android:endY="512"
+                android:startX="0"
+                android:startY="0"
+                android:type="linear">
+                <item
+                    android:color="#FF6A3DF0"
+                    android:offset="0" />
+                <item
+                    android:color="#FF2B1D5C"
+                    android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Peach rotated photo card behind -->
+    <group
+        android:pivotX="237"
+        android:pivotY="247"
+        android:rotation="-12">
+        <path
+            android:fillColor="#FFFFB4A2"
+            android:pathData="M140,112 H334 A28,28 0 0 1 362,140 V354 A28,28 0 0 1 334,382 H140 A28,28 0 0 1 112,354 V140 A28,28 0 0 1 140,112 Z" />
+    </group>
+
+    <!-- Main white polaroid card tilted +5° -->
+    <group
+        android:pivotX="262"
+        android:pivotY="255"
+        android:rotation="5">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M160,110 H364 A28,28 0 0 1 392,138 V372 A28,28 0 0 1 364,400 H160 A28,28 0 0 1 132,372 V138 A28,28 0 0 1 160,110 Z" />
+
+        <!-- Lavender photo frame -->
+        <path
+            android:fillColor="#FFE9E2FF"
+            android:pathData="M168,132 H356 A14,14 0 0 1 370,146 V314 A14,14 0 0 1 356,328 H168 A14,14 0 0 1 154,314 V146 A14,14 0 0 1 168,132 Z" />
+
+        <!-- Warm sun circle -->
+        <path
+            android:fillColor="#FFFFC14D"
+            android:pathData="M292,184 A24,24 0 1 0 340,184 A24,24 0 1 0 292,184 Z" />
+
+        <!-- Violet mountain peaks clipped to rounded frame bottom -->
+        <path
+            android:fillColor="#FF6A3DF0"
+            android:pathData="M154,314 L222,222 L272,286 L304,250 L370,314 A14,14 0 0 1 356,328 H168 A14,14 0 0 1 154,314 Z" />
+
+        <!-- Polaroid caption bar -->
+        <path
+            android:pathData="M182,364 H290"
+            android:strokeColor="#FF2B1D5C"
+            android:strokeLineCap="round"
+            android:strokeWidth="14" />
+    </group>
+
+    <!-- Coral microphone badge -->
+    <path
+        android:fillColor="#FFFF6F59"
+        android:pathData="M310,382 A72,72 0 1 0 454,382 A72,72 0 1 0 310,382 Z"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="12" />
+
+    <!-- Microphone capsule -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M382,340 A16,16 0 0 1 398,356 V380 A16,16 0 0 1 366,380 V356 A16,16 0 0 1 382,340 Z" />
+
+    <!-- Microphone stand arc -->
+    <path
+        android:pathData="M352,380 Q352,412 382,412 Q412,412 412,380 M382,412 V428"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="9" />
+</vector>

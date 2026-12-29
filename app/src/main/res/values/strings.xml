@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">The Memories</string>
+    <string name="app_tagline">Just say it, find it.</string>
+    <string name="splash_subtitle">Aapki yaadein, files aur notes — hamesha safe</string>
+
+    <!-- Bottom navigation labels -->
+    <string name="nav_home">Home</string>
+    <string name="nav_files">Files</string>
+    <string name="nav_notes">Notes</string>
+    <string name="nav_assistant">Assistant</string>
+
+    <!-- Common actions -->
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_save">Save</string>
+    <string name="action_open">Open</string>
+    <string name="action_share">Share</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_close">Close</string>
+    <string name="action_retry">Phir se try karein</string>
+    <string name="action_add">Add</string>
+
+    <!-- Offline & Privacy badges -->
+    <string name="badge_offline_safe">Offline Safe</string>
+    <string name="badge_privacy_short">Sirf file ka naam, tags aur details AI ko jaate hain — file ke andar ka data nahi.</string>
+</resources>

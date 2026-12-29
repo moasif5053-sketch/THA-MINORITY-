@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="splash_background">#FF3B2485</color>
+    <color name="brand_violet">#FF6A3DF0</color>
+    <color name="brand_indigo">#FF2B1D5C</color>
+    <color name="brand_coral">#FFFF6F59</color>
+    <color name="brand_peach">#FFFFB4A2</color>
+    <color name="brand_gold">#FFFFC14D</color>
+    <color name="brand_lavender">#FFE9E2FF</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

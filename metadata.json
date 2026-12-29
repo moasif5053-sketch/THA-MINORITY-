@@ -1,0 +1,6 @@
+{
+  "name": "The Memories",
+  "description": "Personal file, photo and notes manager in Hindi with a voice Gemini AI assistant. Just say it, find it.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
